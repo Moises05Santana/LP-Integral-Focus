@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Protocolo 13M - Dobre o lucro de clínicas em 13 meses com gestão financeira integrada.">
+    <title>Protocolo 13M - Aumente o Lucro da Sua Clínica | Integral Focus</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-dark: #233f40ff;
+            --primary-gold: #f3c55eff;
+            --primary-light: #bcd2d3ff;
+            --text-dark: #1a1a1a;
+            --text-light: #ffffff;
+            --text-muted: #666666;
+            --bg-light: #f8f9fa;
+            --border-color: #e0e0e0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--text-dark);
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        p {
+            font-size: 1rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+
+        a {
+            color: var(--primary-dark);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+        }
+
+        .btn-primary:hover {
+            background-color: #1a2a2b;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(35, 63, 64, 0.2);
+        }
+
+        .btn-secondary {
+            background-color: var(--primary-gold);
+            color: var(--text-dark);
+        }
+
+        .btn-secondary:hover {
+            background-color: #e0b050;
+            transform: translateY(-2px);
+        }
+
+        .btn-block {
+            width: 100%;
+            display: block;
+            margin-top: 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .row {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .col-50 {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        header {
+            background-color: var(--text-light);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-muted);
+        }
+
+        nav a:hover {
+            color: var(--primary-dark);
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+        }
+
+        .whatsapp-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 12px rgba(35, 63, 64, 0.3);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .whatsapp-button:hover {
+            background-color: #1a2a2b;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(35, 63, 64, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .whatsapp-button {
+                bottom: 20px;
+                right: 20px;
+                width: 55px;
+                height: 55px;
+                font-size: 1.5rem;
+            }
+        }
+
+        .hero {
+            background: linear-gradient(135deg, rgba(243, 197, 94, 0.2) 0%, rgba(188, 210, 211, 0.5) 100%),
+                        url('https://cdn.tess.im/assets/uploads/7781713d-9d34-4981-9f85-b2d076539ef7.png') center/cover no-repeat;
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.7);
+            z-index: 1;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-dark);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            line-height: 1.8;
+        }
+
+        .hero-bullets {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            max-width: 800px;
+            margin: 2rem auto;
+            text-align: left;
+        }
+
+        .bullet-item {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+
+        .bullet-item::before {
+            content: "✓";
+            font-weight: 700;
+            color: var(--primary-dark);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .bullet-item p {
+            margin: 0;
+            color: var(--text-dark);
+        }
+
+        .hero-form {
+            background-color: var(--text-light);
+            border-radius: 12px;
+            padding: 2rem;
+            max-width: 500px;
+            margin: 2rem auto 0;
+            box-shadow: 0 10px 30px rgba(35, 63, 64, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-dark);
+            box-shadow: 0 0 0 3px rgba(35, 63, 64, 0.1);
+        }
+
+        .form-note {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        .problem-section {
+            padding: 80px 0;
+            background-color: var(--bg-light);
+        }
+
+        .problem-section h2 {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .problem-subtitle {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .problem-bullets {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            max-width: 800px;
+            margin: 2rem auto;
+        }
+
+        .problem-item {
+            display: flex;
+            gap: 1rem;
+            background-color: var(--text-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-gold);
+        }
+
+        .problem-item::before {
+            content: "⚠";
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .problem-item p {
+            margin: 0;
+            color: var(--text-dark);
+        }
+
+        .problem-cta {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .testimonials {
+            padding: 80px 0;
+            background-color: var(--text-light);
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--primary-light);
+            padding: 2rem;
+            border-radius: 12px;
+            border-top: 4px solid var(--primary-dark);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 24px rgba(35, 63, 64, 0.15);
+        }
+
+        .testimonial-text {
+            color: var(--text-dark);
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-dark);
+            margin-bottom: 0.25rem;
+        }
+
+        .testimonial-role {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .qualification {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #233f40ff 0%, #1a2a2b 100%);
+            color: var(--text-light);
+        }
+
+        .qualification h2 {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .qualification-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .qualification-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .qualification-column h3 {
+            color: var(--text-light) !important;
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .qualification-list {
+            list-style: none;
+        }
+
+        .qualification-list li {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            align-items: flex-start;
+        }
+
+        .qualification-list li::before {
+            content: "✓";
+            color: var(--primary-gold);
+            font-weight: 700;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .qualification-list.not-for {
+            opacity: 0.8;
+        }
+
+        .qualification-list.not-for li::before {
+            content: "✕";
+            color: rgba(243, 197, 94, 0.6);
+        }
+
+        .qualification-cta {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .qualification-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .pillars {
+            padding: 80px 0;
+            background-color: var(--bg-light);
+        }
+
+        .pillars h2 {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .pillars-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 3rem;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .pillar-card {
+            background: linear-gradient(135deg, #233f40ff 0%, #1a2a2b 100%);
+            color: var(--text-light);
+            padding: 2.5rem;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pillar-card::before {
+            content: attr(data-number);
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            font-size: 5rem;
+            opacity: 0.1;
+            font-weight: 700;
+        }
+
+        .pillar-number {
+            background-color: var(--primary-gold);
+            color: var(--text-dark);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .pillar-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--primary-gold);
+        }
+
+        .pillar-content h4 {
+            font-weight: 600;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .pillar-content ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .pillar-content li {
+            display: flex;
+            gap: 0.75rem;
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+            align-items: flex-start;
+        }
+
+        .pillar-content li::before {
+            content: "•";
+            color: var(--primary-gold);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .what-you-get {
+            padding: 80px 0;
+            background-color: var(--text-light);
+        }
+
+        .what-you-get h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .deliverables {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto 3rem;
+        }
+
+        .deliverable-item {
+            background-color: var(--bg-light);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary-gold);
+            text-align: center;
+        }
+
+        .deliverable-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .deliverable-item h4 {
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--primary-dark);
+        }
+
+        .deliverable-item p {
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .deliverables {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .how-it-works {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #233f40ff 0%, #1a2a2b 100%);
+            color: var(--text-light);
+        }
+
+        .how-it-works h2 {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .step {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 12px;
+            border-top: 4px solid var(--primary-gold);
+            position: relative;
+        }
+
+        .step-number {
+            background-color: var(--primary-gold);
+            color: var(--primary-dark);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .step h4 {
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+        }
+
+        .step p {
+            color: rgba(255, 255, 255, 0.9);
+            margin: 0;
+        }
+
+        .founder {
+            padding: 80px 0;
+            background-color: var(--bg-light);
+        }
+
+        .founder-content {
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .founder-image {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+        }
+
+        .founder-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(35, 63, 64, 0.15);
+        }
+
+        .founder-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .founder-text h2 {
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .founder-text p {
+            margin-bottom: 1rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+
+        .founder-credentials {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .credential {
+            background-color: var(--text-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-gold);
+        }
+
+        .credential-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        .credential-label {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+        }
+
+        .faq {
+            padding: 80px 0;
+            background-color: var(--text-light);
+        }
+
+        .faq h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background-color: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-dark);
+        }
+
+        .faq-question {
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 1rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question::after {
+            content: "+";
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-question::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            color: var(--text-muted);
+            display: none;
+            line-height: 1.8;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        .final-cta {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #233f40ff 0%, #1a2a2b 100%);
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .final-cta p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        footer {
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+            padding: 2rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-content a {
+            color: var(--text-light);
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer-content a:hover {
+            opacity: 1;
+        }
+
+        .footer-disclaimer {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .hero {
+                padding: 50px 0;
+                min-height: auto;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero-bullets {
+                grid-template-columns: 1fr;
+            }
+
+            .row {
+                gap: 1.5rem;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pillars-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .steps {
+                grid-template-columns: 1fr;
+            }
+
+            .founder-content {
+                gap: 1.5rem;
+            }
+
+            .qualification-content {
+                gap: 1.5rem;
+            }
+
+            .problem-bullets {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <a href="https://wa.me/5524993271075?text=Olá, tenho interesse no Protocolo 13M!" class="whatsapp-button" title="Enviar mensagem via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- HEADER / NAVEGAÇÃO -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Integral Focus</a>
+            <nav>
+                <ul>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#para-quem">Para quem é</a></li>
+                    <li><a href="#pilares">Os 3 pilares</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <button class="btn btn-primary" onclick="document.getElementById('hero-form').scrollIntoView({behavior: 'smooth'})">Quero receber</button>
+        </div>
+    </header>
+
+    <!-- SEÇÃO 1: HERO (Primeira Dobra) -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <h1>O protocolo financeiro que organiza o caixa e aumenta o lucro de clínicas em até 13 meses</h1>
+            <p>Sem depender de "mais pacientes" e sem lotar a agenda.</p>
+
+            <p style="font-size: 1rem; margin-top: 1.5rem;">
+                Você pode estar faturando bem e, mesmo assim, o dinheiro não sobrar no bolso. O Protocolo 13M foi criado para transformar faturamento em lucro de verdade, com controle, previsibilidade e decisões baseadas em números.
+            </p>
+
+            <div class="hero-bullets">
+                <div class="bullet-item">
+                    <p>Saiba exatamente quanto cada procedimento deixa de lucro (e onde ele está sendo perdido)</p>
+                </div>
+                <div class="bullet-item">
+                    <p>Ajuste preço e mix de serviços sem "chutar" e sem medo de cair conversão</p>
+                </div>
+                <div class="bullet-item">
+                    <p>Reduza vazamentos (despesas, parcelamentos, inadimplência e retrabalhos) com rotina simples</p>
+                </div>
+                <div class="bullet-item">
+                    <p>Alinhe financeiro + marketing + atendimento para a clínica crescer com margem</p>
+                </div>
+            </div>
+
+            <div class="hero-form" id="hero-form">
+                <h3 style="text-align: center; margin-bottom: 1.5rem;">Receba os detalhes do Protocolo 13M</h3>
+                <form id="captureForm" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="whatsapp">WhatsApp</label>
+                        <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 9xxxx-xxxx" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="specialty">Especialidade</label>
+                        <select id="specialty" name="specialty" required>
+                            <option value="">Selecione uma especialidade</option>
+                            <option value="cirurgia-plastica">Cirurgia Plástica</option>
+                            <option value="odontologia">Odontologia</option>
+                            <option value="ortopedia">Ortopedia</option>
+                            <option value="oftalmologia">Oftalmologia</option>
+                            <option value="outra">Outra</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">Cidade</label>
+                        <input type="text" id="city" name="city">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="revenue">Faturamento mensal aproximado</label>
+                        <select id="revenue" name="revenue" required>
+                            <option value="">Selecione</option>
+                            <option value="30-50k">R$ 30 mil - R$ 50 mil</option>
+                            <option value="50-100k">R$ 50 mil - R$ 100 mil</option>
+                            <option value="100-200k">R$ 100 mil - R$ 200 mil</option>
+                            <option value="200k+">Acima de R$ 200 mil</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Receber os detalhes + Aplicar para diagnóstico
+                    </button>
+
+                    <p class="form-note">✓ Gratuito | ✓ Leva 1 minuto | ✓ Sem compromisso</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 2: PROBLEMA -->
+    <section class="problem-section">
+        <div class="container">
+            <h2>Se isso parece familiar, você não está sozinho</h2>
+            <p class="problem-subtitle">
+                Por que clínicas faturam alto e mesmo assim vivem no aperto?
+            </p>
+
+            <div class="problem-bullets">
+                <div class="problem-item">
+                    <p><strong>Preço baseado em "mercado"</strong> e não em margem real</p>
+                </div>
+                <div class="problem-item">
+                    <p><strong>Custos fixos</strong> que cresceram sem um teto claro</p>
+                </div>
+                <div class="problem-item">
+                    <p><strong>Parcelamento</strong> mal planejado e fluxo de caixa sem previsibilidade</p>
+                </div>
+                <div class="problem-item">
+                    <p><strong>Inadimplência, glosas, reembolsos</strong> e cancelamentos corroendo margem</p>
+                </div>
+                <div class="problem-item">
+                    <p><strong>Marketing gerando movimento,</strong> mas operação não converte com eficiência</p>
+                </div>
+                <div class="problem-item">
+                    <p><strong>Falta de controle</strong> e decisões sem números</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-weight: 600; font-size: 1.1rem; margin-top: 2rem; color: var(--primary-dark);">
+                O Protocolo 13M existe para colocar governança nesse sistema — e fazer o lucro aparecer.
+            </p>
+
+            <div class="problem-cta">
+                <button class="btn btn-secondary" onclick="document.getElementById('hero-form').scrollIntoView({behavior: 'smooth'})">
+                    Quero receber os detalhes
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 3: DEPOIMENTOS -->
+    <section class="testimonials" id="depoimentos">
+        <div class="container">
+            <h2>O que clientes comentam sobre a Integral Focus</h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Em apenas dois anos, o rigor e a responsabilidade financeira trazidos por José Victor à direção resultaram em uma série de melhorias concretas. Além de dobrar o número de atendimentos e sanar os atrasos de pagamento, sua atuação foi decisiva para aprimorar o gerenciamento financeiro com tecnologia, o que possibilitou expandir os serviços e garante um crescimento contínuo."
+                    </p>
+                    <p class="testimonial-author">Diretor de Operações</p>
+                    <p class="testimonial-role">Clínica de especialidades</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Já trabalhamos juntos há mais de um ano. E queria te agradecer, tá? Cara, é um trabalho de excelência mesmo que você faz. Toda segunda-feira entra em contato comigo, não deixa uma conta passar, não deixa uma cobrança passar, com atenção e zelo. A implementação foi espetacular, funcionou pra caramba."
+                    </p>
+                    <p class="testimonial-author">Bruno Tamancoldi</p>
+                    <p class="testimonial-role">Gestor Financeiro</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Saímos de um cenário de completa desorganização financeira para ter visibilidade total do caixa. Agora sei exatamente quanto cada procedimento deixa de lucro. Isso transformou completamente a forma como tomamos decisões na clínica."
+                    </p>
+                    <p class="testimonial-author">Cirurgião Responsável</p>
+                    <p class="testimonial-role">Clínica de cirurgia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 4: QUALIFICAÇÃO -->
+    <section class="qualification" id="para-quem">
+        <div class="container">
+            <h2>Não é para todo mundo.</h2>
+            <p class="qualification-subtitle">É para você que é cirurgião/dono de clínica e quer lucro com controle.</p>
+
+            <div class="qualification-content">
+                <div class="qualification-column">
+                    <h3>É para você se...</h3>
+                    <ul class="qualification-list">
+                        <li>É cirurgião e tem clínica (ou está estruturando uma)</li>
+                        <li>Fatura, mas sente que o dinheiro "some"</li>
+                        <li>Tem agência/equipe de marketing e quer que o financeiro acompanhe</li>
+                        <li>Quer previsibilidade de caixa e clareza de metas</li>
+                        <li>Quer aumentar lucro sem se sobrecarregar com a agenda</li>
+                    </ul>
+                </div>
+
+                <div class="qualification-column">
+                    <h3>Não é para você se...</h3>
+                    <ul class="qualification-list not-for">
+                        <li>Você quer "fórmula mágica" em 7 dias</li>
+                        <li>Não está disposto a olhar números e seguir rotina simples</li>
+                        <li>Quer apenas "mais pacientes" sem mexer em preço e custo</li>
+                        <li>Não tem mínima organização e não quer organizar</li>
+                        <li>Procura por algo 100% passivo e sem implementação</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="qualification-cta">
+                <button class="btn btn-secondary" onclick="document.getElementById('hero-form').scrollIntoView({behavior: 'smooth'})">
+                    Se você se encaixa, receba os detalhes agora
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 5: OS 3 PILARES -->
+    <section class="pillars" id="pilares">
+        <div class="container">
+            <h2>Os 3 pilares do Protocolo 13M</h2>
+            <p class="pillars-subtitle">Um sistema integrado que transforma números em decisões e decisões em lucro.</p>
+
+            <div class="pillars-grid">
+                <div class="pillar-card" data-number="1">
+                    <div class="pillar-number">1</div>
+                    <div class="pillar-title">Data-Driven Financeiro</div>
+
+                    <div class="pillar-content">
+                        <h4>O que fazemos:</h4>
+                        <ul>
+                            <li>Raio-X financeiro e operacional da clínica</li>
+                            <li>Diagnóstico de margem e pontos de vazamento</li>
+                            <li>Metas claras e indicadores de gestão</li>
+                        </ul>
+
+                        <h4>O que você recebe:</h4>
+                        <ul>
+                            <li>Painel de KPIs (margem, caixa, custos, conversão)</li>
+                            <li>Mapa de prioridades (o que atacar primeiro)</li>
+                            <li>Plano de precificação baseado em margem</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="pillar-card" data-number="2">
+                    <div class="pillar-number">2</div>
+                    <div class="pillar-title">Governança Financeira</div>
+
+                    <div class="pillar-content">
+                        <h4>O que fazemos:</h4>
+                        <ul>
+                            <li>Revisão e otimização da estrutura de custos</li>
+                            <li>Precificação e políticas (descontos, parcelamentos)</li>
+                            <li>Rotina de controle e responsabilidades</li>
+                        </ul>
+
+                        <h4>O que você recebe:</h4>
+                        <ul>
+                            <li>Modelo de orçamento e teto de custos</li>
+                            <li>Regras simples para parar de "perder lucro"</li>
+                            <li>Rotina de fechamento e previsibilidade</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="pillar-card" data-number="3">
+                    <div class="pillar-number">3</div>
+                    <div class="pillar-title">Aumento de Lucro</div>
+
+                    <div class="pillar-content">
+                        <h4>O que fazemos:</h4>
+                        <ul>
+                            <li>Colocar o plano em prática com rituais semanais</li>
+                            <li>Acompanhar fluxo de caixa e previsibilidade</li>
+                            <li>Alinhar financeiro com marketing e atendimento</li>
+                        </ul>
+
+                        <h4>O que você recebe:</h4>
+                        <ul>
+                            <li>Plano de ação com prazos (30/60/90 dias)</li>
+                            <li>Checklists operacionais</li>
+                            <li>Acompanhamento para garantir implementação</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="problem-cta" style="margin-top: 3rem;">
+                <button class="btn btn-secondary" onclick="document.getElementById('hero-form').scrollIntoView({behavior: 'smooth'})">
+                    Receber os detalhes do Protocolo + Aplicar para diagnóstico
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 6: O QUE VOCÊ RECEBE -->
+    <section class="what-you-get">
+        <div class="container">
+            <h2>Ao se inscrever, você recebe gratuitamente:</h2>
+
+            <div class="deliverables">
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">📄</div>
+                    <h4>Documento do Protocolo</h4>
+                    <p>Passo a passo completo dos 3 pilares + cronograma de implementação</p>
+                </div>
+
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">📊</div>
+                    <h4>Lista de KPIs</h4>
+                    <p>Indicadores essenciais para clínica (o que acompanhar toda semana)</p>
+                </div>
+
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">⚠️</div>
+                    <h4>Checklist de Vazamentos</h4>
+                    <p>Os 10 "furos" mais comuns que destroem a margem (e como consertar)</p>
+                </div>
+
+                <div class="deliverable-item">
+                    <div class="deliverable-icon">💬</div>
+                    <h4>Convite para Diagnóstico</h4>
+                    <p>Conversa qualificada para mapear prioridades (sujeito a elegibilidade)</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; color: var(--text-muted); font-style: italic; margin-top: 2rem;">
+                <strong>Nota:</strong> Por ser um trabalho próximo, abrimos poucas conversas de diagnóstico por semana. A disponibilidade é limitada.
+            </p>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 7: COMO FUNCIONA -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>Como funciona a partir daqui</h2>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Você preenche o formulário</h4>
+                    <p>Recebe o material do Protocolo 13M no e-mail e WhatsApp.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Você responde 3 perguntas</h4>
+                    <p>Qualificação rápida por WhatsApp ou e-mail para saber se faz sentido.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Você agenda (se quiser)</h4>
+                    <p>Diagnóstico Financeiro para mapear prioridades e próximos passos.</p>
+                </div>
+            </div>
+
+            <div class="problem-cta" style="margin-top: 3rem;">
+                <button class="btn btn-secondary" onclick="document.getElementById('hero-form').scrollIntoView({behavior: 'smooth'})">
+                    Quero começar agora
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 8: SOBRE (FUNDADOR) -->
+    <section class="founder">
+        <div class="container">
+            <div class="founder-content">
+                <div class="founder-image">
+                    <img src="https://cdn.tess.im/assets/uploads/646db89e-06f7-4483-8198-68e4779fed27.png" alt="José Victor - Fundador Integral Focus">
+                </div>
+
+                <div class="founder-text">
+                    <h2>Quem criou o protocolo</h2>
+                    <p>
+                        Eu sou <strong>José Victor</strong>, fundador da Integral Focus. Eu ajudo cirurgiões e clínicas a transformar faturamento em lucro com gestão financeira aplicada ao dia a dia: indicadores, governança e execução com rotina simples.
+                    </p>
+                    <p>
+                        Ao invés de depender de "mais demanda" ou de trabalhar mais horas, o foco é: <strong>margem, caixa e previsibilidade</strong> — para a clínica crescer com saúde.
+                    </p>
+                    <p>
+                        Minha missão é levar clínicas a um alcance real de resultados acima da média por meio de uma gestão financeira e empresarial integrada e personalizada.
+                    </p>
+
+                    <div class="founder-credentials">
+                        <div class="credential">
+                            <div class="credential-number">10+</div>
+                            <div class="credential-label">Anos de experiência em gestão financeira</div>
+                        </div>
+                        <div class="credential">
+                            <div class="credential-number">50+</div>
+                            <div class="credential-label">Clínicas e projetos implementados</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 9: FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2>Perguntas frequentes</h2>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Isso é consultoria, mentoria ou curso?
+                    </div>
+                    <div class="faq-answer">
+                        É um protocolo de implementação com método e acompanhamento. Você recebe o plano, os indicadores, a rotina e tem suporte para executar. Não é só teoria — é prática.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Em quanto tempo eu vejo resultado?
+                    </div>
+                    <div class="faq-answer">
+                        Algumas melhorias aparecem rápido (clareza, controle, cortes de desperdício). Crescimento consistente de lucro depende de execução, cenário e ajustes de precificação/custos. Por isso falamos em 13 meses.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Preciso investir em tráfego ou "mais pacientes"?
+                    </div>
+                    <div class="faq-answer">
+                        Não necessariamente. O protocolo não depende de "mais pacientes"; ele organiza margem, caixa e decisões. Se houver marketing, alinhamos para não gerar volume sem lucro.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Minha clínica é pequena. Serve para mim?
+                    </div>
+                    <div class="faq-answer">
+                        Serve se você já tem operação e está disposto a organizar números e rotina. No diagnóstico eu confirmo elegibilidade e adaptamos se necessário.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Vocês fazem contabilidade?
+                    </div>
+                    <div class="faq-answer">
+                        Não. O foco é gestão financeira e governança gerencial. Contabilidade é complementar e você trabalha com seu contador/escritório já existente.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Como recebo os detalhes?
+                    </div>
+                    <div class="faq-answer">
+                        Após preencher o formulário, você recebe no e-mail e WhatsApp. Depois respondemos 3 perguntas de qualificação e, se fizer sentido, você agenda o diagnóstico.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 10: CTA FINAL -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Pronto para transformar seu faturamento em lucro real?</h2>
+            <p>Receba os detalhes do Protocolo 13M e aplique para o Diagnóstico Financeiro.</p>
+            <button class="btn btn-secondary" onclick="document.getElementById('hero-form').scrollIntoView({behavior: 'smooth'})">
+                Receber os detalhes agora
+            </button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#header">Voltar ao topo</a>
+                <a href="mailto:contato@integralfocus.com.br">contato@integralfocus.com.br</a>
+                <a href="https://wa.me/5524993271075" target="_blank">WhatsApp (24) 99327-1075</a>
+                <a href="#privacy">Política de Privacidade</a>
+            </div>
+            <p class="footer-disclaimer">
+                Integral Focus © 2024. Resultados variam conforme execução e cenário. Não há garantia de ganhos específicos. O protocolo é um complemento a contabilidade profissional e consultoria jurídica, não as substitui. Leia os termos antes de contratar.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleFAQ(element) {
+            element.parentElement.classList.toggle('active');
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const formData = {
+                name: document.getElementById('name').value,
+                whatsapp: document.getElementById('whatsapp').value,
+                email: document.getElementById('email').value,
+                specialty: document.getElementById('specialty').value,
+                city: document.getElementById('city').value,
+                revenue: document.getElementById('revenue').value,
+            };
+
+            console.log('Dados capturados:', formData);
+
+            alert(`Obrigado, ${formData.name}! Você receberá os detalhes em breve.`);
+            document.getElementById('captureForm').reset();
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        console.log('Página Integral Focus carregada');
+    </script>
+</body>
+
+</html>
